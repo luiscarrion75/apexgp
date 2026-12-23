@@ -1,0 +1,72 @@
+# Levantar todo:   docker compose up -d --build
+# Correr pruebas:  docker compose run --rm test
+# Vista previa:    docker compose --profile web up -d
+name: f1-race
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      # Credenciales solo para desarrollo local.
+      POSTGRES_USER: f1
+      POSTGRES_PASSWORD: f1_local
+      POSTGRES_DB: f1
+    # 5433 en el PC: el 5432 suele estar ocupado por otros proyectos.
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U f1 -d f1"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build: ./backend
+    init: true
+    environment:
+      DATABASE_URL: postgres://f1:f1_local@db:5432/f1
+      BIND_ADDRESS: 0.0.0.0:8090
+    # Solo visible en este PC. El celular llega por USB con `adb reverse`.
+    ports:
+      - "127.0.0.1:8090:8090"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Todas las pruebas, incluidas las de PostgreSQL, dentro de Linux.
+  test:
+    profiles: [test]
+    build:
+      context: ./backend
+      target: dev
+    command: cargo test --locked -- --include-ignored
+    environment:
+      DATABASE_URL: postgres://f1:f1_local@db:5432/f1
+      CARGO_TARGET_DIR: /target
+    volumes:
+      - ./backend:/app
+      - cargo_registry:/usr/local/cargo/registry
+      - test_target:/target
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Vista previa de la app en el navegador: http://localhost:8091
+  # Antes: `flutter build web` en mobile/.
+  web:
+    profiles: [web]
+    image: nginx:1.27-alpine
+    volumes:
+      - ./mobile/build/web:/usr/share/nginx/html:ro
+      - ./mobile/web-preview.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "127.0.0.1:8091:80"
+    depends_on:
+      - backend
+
+volumes:
+  db_data:
+  cargo_registry:
+  test_target:

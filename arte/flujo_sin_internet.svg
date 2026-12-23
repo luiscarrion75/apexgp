@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" width="800" height="160" role="img" aria-label="Recorrido de una vuelta: se corre, se guarda en el celular, se sincroniza y aparece en la clasificación">
+  <defs><marker id="f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#94a3b8"/></marker></defs>
+  <rect x="2" y="2" width="796" height="156" rx="14" fill="#161923"/>
+  <rect x="20" y="28" width="160" height="76" rx="10" fill="#1e2333" stroke="#7c5cff" stroke-width="2"/>
+  <text x="100.0" y="61.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">1. Corres</text>
+  <text x="100.0" y="84.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#cbd5e1">una vuelta</text>
+  <line x1="183" y1="66" x2="216" y2="66" stroke="#94a3b8" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="220" y="28" width="160" height="76" rx="10" fill="#1e2333" stroke="#eab308" stroke-width="2"/>
+  <text x="300.0" y="61.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">2. Se guarda</text>
+  <text x="300.0" y="84.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#cbd5e1">en el celular</text>
+  <line x1="383" y1="66" x2="416" y2="66" stroke="#94a3b8" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="420" y="28" width="160" height="76" rx="10" fill="#1e2333" stroke="#7c5cff" stroke-width="2"/>
+  <text x="500.0" y="61.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">3. Sincronizas</text>
+  <text x="500.0" y="84.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#cbd5e1">cuando hay internet</text>
+  <line x1="583" y1="66" x2="616" y2="66" stroke="#94a3b8" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="620" y="28" width="160" height="76" rx="10" fill="#1e2333" stroke="#38bdf8" stroke-width="2"/>
+  <text x="700.0" y="61.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">4. Clasificación</text>
+  <text x="700.0" y="84.0" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#cbd5e1">posición y puntos</text>
+  <text x="300" y="138" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#fde047">Sin internet, espera aquí sin perderse</text>
+</svg>

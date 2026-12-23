@@ -1,0 +1,7 @@
+# sqlx guarda una huella de cada migración: con otros saltos de línea la
+# tomaría por modificada y el backend no arrancaría. Por eso todo va en LF.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.blend binary
+*.glb binary

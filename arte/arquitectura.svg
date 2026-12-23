@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 316" width="820" height="316" role="img" aria-label="Arquitectura: Celular offline-first y Backend en 3 capas">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#eab308"/>
+    </marker>
+    <marker id="arrow-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <!-- Fondo contenedor -->
+  <rect x="4" y="4" width="812" height="308" rx="14" fill="#161923" stroke="#2d3548" stroke-width="1.5"/>
+
+  <!-- Subgrafo: Celular -->
+  <rect x="26" y="24" width="246" height="268" rx="10" fill="#1e2333" stroke="#7c5cff" stroke-width="1.5"/>
+  <text x="149" y="48" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#c4b5fd">Celular (Flutter · Offline-First)</text>
+
+  <!-- Nodo: Pantallas Flutter -->
+  <rect x="53" y="68" width="192" height="44" rx="8" fill="#283046" stroke="#4b5675" stroke-width="1.2"/>
+  <text x="149" y="95" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Pantallas Flutter + 3D</text>
+
+  <!-- Flecha: UI -> RaceRepository -->
+  <line x1="149" y1="112" x2="149" y2="132" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+
+  <!-- Nodo: RaceRepository (móvil) -->
+  <rect x="53" y="138" width="192" height="48" rx="8" fill="#283046" stroke="#eab308" stroke-width="1.5"/>
+  <text x="149" y="160" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700" fill="#fef08a">RaceRepository</text>
+  <text x="149" y="176" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#cbd5e1">guarda primero, sincroniza después</text>
+
+  <!-- Flecha: RaceRepository -> SQLite -->
+  <line x1="149" y1="186" x2="149" y2="214" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#arrow-sky)"/>
+
+  <!-- Nodo: SQLite -->
+  <rect x="61" y="220" width="176" height="50" rx="25" fill="#172336" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="149" y="242" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe">SQLite local</text>
+  <text x="149" y="258" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10.5" fill="#7dd3fc">sync_status = pending</text>
+
+  <!-- Enlace de sincronización: Celular -> Backend -->
+  <text x="334" y="138" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" fill="#fde047">HTTP / JSON</text>
+  <text x="334" y="153" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#cbd5e1">solo al sincronizar</text>
+  <line x1="245" y1="162" x2="413" y2="162" stroke="#eab308" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-amber)"/>
+
+  <!-- Subgrafo: Backend -->
+  <rect x="396" y="24" width="398" height="268" rx="10" fill="#1e2333" stroke="#eab308" stroke-width="1.5"/>
+  <text x="595" y="48" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#fde047">Backend en 3 capas (Rust)</text>
+
+  <!-- Nodo: presentation -->
+  <rect x="419" y="138" width="152" height="48" rx="8" fill="#283046" stroke="#64748b" stroke-width="1.4"/>
+  <text x="495" y="159" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700" fill="#f1f5f9">presentation</text>
+  <text x="495" y="175" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#94a3b8">rutas axum · JSON</text>
+
+  <!-- Flecha: presentation -> business -->
+  <path d="M 495 138 L 495 96 Q 495 90 501 90 L 606 90" fill="none" stroke="#a78bfa" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text x="550" y="82" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#c4b5fd">usa RaceService</text>
+
+  <!-- Nodo: business -->
+  <rect x="612" y="64" width="160" height="52" rx="8" fill="#2b2250" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="692" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700" fill="#ede9fe">business</text>
+  <text x="692" y="104" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#ddd6fe">reglas + trait puro</text>
+
+  <!-- Nodo: persistence -->
+  <rect x="612" y="154" width="160" height="48" rx="8" fill="#283046" stroke="#64748b" stroke-width="1.4"/>
+  <text x="692" y="175" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700" fill="#f1f5f9">persistence</text>
+  <text x="692" y="191" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10.5" fill="#94a3b8">PgRaceRepository</text>
+
+  <!-- Flecha: persistence -> business (implementa trait) -->
+  <line x1="650" y1="154" x2="650" y2="122" stroke="#a78bfa" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text x="660" y="139" text-anchor="start" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#c4b5fd">implementa el trait</text>
+
+  <!-- Flecha: persistence -> PostgreSQL -->
+  <line x1="692" y1="202" x2="692" y2="226" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#arrow-sky)"/>
+  <text x="702" y="219" text-anchor="start" font-family="Consolas, ui-monospace, monospace" font-size="10.5" fill="#7dd3fc">sqlx</text>
+
+  <!-- Nodo: PostgreSQL -->
+  <rect x="620" y="232" width="144" height="42" rx="21" fill="#172336" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="692" y="258" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe">PostgreSQL</text>
+</svg>
