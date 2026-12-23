@@ -1,4 +1,4 @@
-# 🏎️ Fórmula Uno
+# 🏎️ Apex GP
 
 **Un juego de carreras para celular que funciona incluso sin internet.**
 
@@ -22,9 +22,9 @@ El juego genera el tiempo de cada vuelta: un minuto y medio de carrera se ve en 
 
 ### Los circuitos
 
-| Costa | Sierra | Selva |
+| Pacífico | Andes | Amazonía |
 |:---:|:---:|:---:|
-| <img src="arte/circuito_costa.png" alt="Circuito Costa" width="230"> | <img src="arte/circuito_sierra.png" alt="Circuito Sierra" width="230"> | <img src="arte/circuito_selva.png" alt="Circuito Selva" width="230"> |
+| <img src="arte/circuito_costa.png" alt="Circuito del Pacífico" width="230"> | <img src="arte/circuito_sierra.png" alt="Circuito de los Andes" width="230"> | <img src="arte/circuito_selva.png" alt="Circuito de la Amazonía" width="230"> |
 | Playa, mar y faro | Montañas nevadas | Laguna y pirámide |
 
 El auto y los circuitos están hechos en Blender.

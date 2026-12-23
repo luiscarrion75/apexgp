@@ -1,19 +1,19 @@
--- Catálogo ficticio. Los mismos ids se usarán en la app móvil.
+-- Catálogo personalizado. Los mismos ids se usan en la app móvil.
 INSERT INTO pilots (id, name) VALUES
-    ('piloto-01', 'Alma Rivas'),
-    ('piloto-02', 'Bruno Salcedo'),
-    ('piloto-03', 'Carla Montes'),
-    ('piloto-04', 'Darío Quiroga'),
-    ('piloto-05', 'Elena Pazos'),
-    ('piloto-06', 'Fabio Lerma'),
-    ('piloto-07', 'Gala Ordóñez'),
-    ('piloto-08', 'Hugo Barrera'),
-    ('piloto-09', 'Irene Solís'),
-    ('piloto-10', 'Joel Andrade'),
-    ('piloto-11', 'Kira Novoa'),
-    ('piloto-12', 'Leo Cisneros');
+    ('piloto-01', 'Mateo Villavicencio'),
+    ('piloto-02', 'Valentina Cordero'),
+    ('piloto-03', 'Sebastián Paredes'),
+    ('piloto-04', 'Camila Jaramillo'),
+    ('piloto-05', 'Nicolás Cevallos'),
+    ('piloto-06', 'Sofía Maldonado'),
+    ('piloto-07', 'Andrés Benítez'),
+    ('piloto-08', 'Lucía Zambrano'),
+    ('piloto-09', 'Diego Montalvo'),
+    ('piloto-10', 'Paula Proaño'),
+    ('piloto-11', 'Gabriel Salazar'),
+    ('piloto-12', 'Renata Vélez');
 
 INSERT INTO tracks (id, name) VALUES
-    ('circuito-costa', 'Circuito de la Costa'),
-    ('circuito-sierra', 'Circuito de la Sierra'),
-    ('circuito-selva', 'Circuito de la Selva');
+    ('circuito-costa', 'Circuito del Pacífico'),
+    ('circuito-sierra', 'Circuito de los Andes'),
+    ('circuito-selva', 'Circuito de la Amazonía');

@@ -15,7 +15,7 @@ class F1App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'Fórmula Uno',
+    title: 'Apex GP',
     debugShowCheckedModeBanner: false,
     theme: appTheme,
     home: HomePage(repository: repository),
@@ -107,7 +107,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Fórmula Uno'),
+        title: const Text('Apex GP'),
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 12),
